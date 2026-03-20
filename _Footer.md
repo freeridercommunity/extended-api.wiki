@@ -1,0 +1,1 @@
+Base URL: https://api.yoursite.com/api
