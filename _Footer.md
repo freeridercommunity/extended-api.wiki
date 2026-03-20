@@ -1,1 +1,1 @@
-Base URL: https://api.yoursite.com/api
+> Base URL: https://frhd.zengin.workers.dev/api
