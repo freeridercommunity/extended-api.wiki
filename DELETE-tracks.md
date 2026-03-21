@@ -4,7 +4,7 @@ Hide a track.
 > This action can only be reversed by a moderator.
 
 #### Headers
-- `Authorization`
+- `Authorization: Bearer <token>`
 
 #### URL Parameters
 - `{track_id}`
@@ -13,7 +13,7 @@ The ID of the track to be deleted.
 #### Request Example
 ```http
 DELETE /tracks/1001
-Authorization: Bearer asr_token
+Authorization: Bearer <token>
 ```
 
 #### Response Example
