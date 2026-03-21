@@ -18,7 +18,7 @@ Change user email.
 #### Request Example
 ```http
 PATCH /user/email
-Authorization: Bearer <asr_token>
+Authorization: Bearer <token>
 Content-Type: application/json
 
 {
