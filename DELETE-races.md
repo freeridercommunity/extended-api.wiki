@@ -4,7 +4,7 @@ Remove a race.
 > This action is irreversible and prevents the user from creating another race on the track.
 
 #### Headers
-- `Authorization`
+- `Authorization: Bearer <token>`
 
 #### URL Parameters
 - `{track_id}`
@@ -13,7 +13,7 @@ The ID of the track of the race to be deleted.
 #### Request Example
 ```http
 DELETE /tracks/1001/races
-Authorization: Bearer asr_token
+Authorization: Bearer <token>
 ```
 
 #### Response Example
