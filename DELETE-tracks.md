@@ -27,4 +27,5 @@ Authorization: Bearer asr_token
 #### Errors
 - `400 Bad Request` Invalid track ID
 - `401 Unauthorized` Authentication failed
+- `403 Forbidden` User is not the author
 - `500 Internal Server Error` Something went wrong on the server
