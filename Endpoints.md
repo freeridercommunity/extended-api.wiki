@@ -1,5 +1,5 @@
 ## Tracks
-#### <span style="color:red">**DELETE**</span> [/tracks/{track_id}](DELETE-tracks)
+#### **DELETE** [/tracks/{track_id}](DELETE-tracks)
 Hide a track.
 > [!WARNING]
 > This action can only be reversed by a moderator.
@@ -7,7 +7,7 @@ Hide a track.
 ## Races
 #### **DELETE** [/tracks/{track_id}/races](DELETE-races)
 Remove a race.
-> [!WARNING]
+> [!CAUTION]
 > This action is irreversible and prevents the user from creating another race on the track.
 
 ## Users
