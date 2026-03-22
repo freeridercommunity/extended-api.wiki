@@ -1,3 +1,5 @@
+Base URL: https://frhd.zengin.workers.dev/api
+
 ## Tracks
 #### `DELETE` [/tracks/{track_id}](DELETE-tracks)
 Hide a track.
