@@ -1,5 +1,9 @@
 Base URL: https://frhd.zengin.workers.dev/api
 
+## Auth
+#### `POST` [/auth/asr](POST-asr)
+Get ASR (app-signed-request token) from login.
+
 ## Tracks
 #### `DELETE` [/tracks/{track_id}](DELETE-tracks)
 Hide a track.
