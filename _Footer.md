@@ -1,1 +1,1 @@
-> Base URL: https://frhd.zengin.workers.dev/api
+> Base URL: https://api.freeridercommunity.workers.dev/
